@@ -70,6 +70,17 @@
     max-width: 1200px;
     margin: 0 auto;
   }
+  .hero-top {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+  .hero-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
   .hero .eyebrow {
     text-transform: uppercase;
     font-size: 0.78rem;
@@ -390,6 +401,7 @@
   @media (max-width: 768px) {
     nav ul { display: none; }
     .hero { padding: 4rem 1.5rem 3rem; }
+    .hero-top { grid-template-columns: 1fr; gap: 2.5rem; }
     section { padding: 4rem 1.5rem; }
     .about .grid { grid-template-columns: 1fr; gap: 2rem; }
     .about .photo { width: 180px; }
@@ -416,9 +428,14 @@
 </nav>
 
 <header class="hero">
-  <div class="eyebrow">Scholar &middot; Practitioner &middot; Educator</div>
-  <h1>Embodiment, psychology, and the <em>science</em> of the lived body.</h1>
-  <p class="lead">I am a researcher, doctoral educator, and somatic practitioner whose work explores how lived bodily experience shapes psychological life, perception, and the possibilities for change.</p>
+  <div class="hero-top">
+    <div class="hero-text">
+      <div class="eyebrow">Scholar &middot; Practitioner &middot; Educator</div>
+      <h1>Embodiment, psychology, and the <em>science</em> of the lived body.</h1>
+      <p class="lead">I am a researcher, doctoral educator, and somatic practitioner whose work explores how lived bodily experience shapes psychological life, perception, and the possibilities for change.</p>
+    </div>
+    <img class="hero-photo" src="hero.jpg" width="1600" height="973" alt="Katherine Scanlon Cooley in a supine yoga posture, one knee drawn in, a wooden block beneath her sacrum">
+  </div>
 
   <div class="credentials">
     <div class="cred">
