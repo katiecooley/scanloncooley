@@ -140,6 +140,23 @@
     content: ''; display: block; width: 64px; height: 4px; background: var(--teal); margin-bottom: 2rem;
   }
 
+  /* Practice */
+  .practice-quote {
+    font-size: clamp(1.5rem, 2.8vw, 2.3rem); line-height: 1.3; color: var(--teal);
+    max-width: 30ch; margin-bottom: 1.5rem;
+  }
+  .practice-intro { font-size: 1.15rem; color: var(--ink-soft); max-width: 60ch; margin-bottom: 4rem; }
+  .practice-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+  .practice-col { border-top: 4px solid var(--teal); padding-top: 1.75rem; }
+  .practice-col h3 {
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.05em; font-size: 1.15rem; line-height: 1.2; margin-bottom: 1rem;
+  }
+  .practice-col p { color: var(--ink-soft); font-size: 1.05rem; line-height: 1.65; }
+  .practice-close { border-top: 1px solid var(--line); padding-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem 3rem; }
+  .practice-close p { font-size: 1.15rem; max-width: 60ch; }
+  @media (max-width: 860px) { .practice-grid { grid-template-columns: 1fr; gap: 2.25rem; } }
+
   /* Ways to work with me */
   .offerings { background: var(--teal); color: var(--paper); }
   .offerings .kicker { color: var(--teal-light); }
@@ -305,6 +322,7 @@
   <div class="container">
     <a class="logo" href="#top">Katie Scanlon Cooley<span>, PhD</span></a>
     <ul>
+      <li><a href="#practice">Practice</a></li>
       <li><a href="#offerings">Work with me</a></li>
       <li><a href="#path">Path</a></li>
       <li><a href="#book">Book</a></li>
@@ -364,34 +382,57 @@
   <figcaption>Speaking at the lululemon Ambassador Summit</figcaption>
 </figure>
 
+<section id="practice" class="practice">
+  <div class="container">
+    <div class="kicker reveal">Practice</div>
+    <h2 class="big reveal">Something you feel in your bones.</h2>
+    <p class="practice-quote reveal">&ldquo;I have a complicated relationship with my body.&rdquo;</p>
+    <p class="practice-intro reveal">I hear it all the time, often from people who have done everything they were told: trained, stretched, rested, and tried again. The body becomes one more thing to manage, and the relationship gets harder, not easier.</p>
+    <div class="practice-grid stagger">
+      <div class="practice-col reveal" style="--i:0">
+        <h3>What you might be feeling</h3>
+        <p>A body that&rsquo;s become something to manage. Old injuries that set the terms. A mind that runs ahead while the body trails behind.</p>
+      </div>
+      <div class="practice-col reveal" style="--i:1">
+        <h3>What practice offers</h3>
+        <p>Not a fix, but a relationship: practical ways to care for the body you live in, so it can become a place you return to rather than a problem you work around.</p>
+      </div>
+      <div class="practice-col reveal" style="--i:2">
+        <h3>What we do together</h3>
+        <p>Katonah Yoga&reg;, breath, and simple reflective practices, in small groups at Joy Yoga Project. A steady structure, offered with care.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="offerings" class="offerings">
   <div class="container">
     <div class="kicker reveal">Ways to work with me</div>
-    <h2 class="big reveal">Practice. Teaching. Research. Conversation.</h2>
+    <h2 class="big reveal">Classes. Programs. Mentorship. Speaking.</h2>
     <div class="offer-grid stagger">
       <div class="offer reveal" style="--i:0">
         <div class="offer-num">01</div>
-        <h3>Practice</h3>
-        <p>Classes and small-group practice with Katie Cooley at Joy Yoga Project in Spokane, rooted in Katonah Yoga&reg;.</p>
-        <a href="mailto:cooley.katherine@gmail.com?subject=Practice%20at%20Joy%20Yoga%20Project">By invitation &middot; Inquire &rarr;</a>
+        <h3>Classes</h3>
+        <p>Katonah Yoga&reg; classes and small groups with Katie Cooley at Joy Yoga Project in Spokane.</p>
+        <a href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Joy Yoga Project &rarr;</a>
       </div>
       <div class="offer reveal" style="--i:1">
         <div class="offer-num">02</div>
-        <h3>Teaching &amp; mentorship</h3>
-        <p>Graduate teaching at Saybrook University, doctoral advising and methodology support, and Mind-Body-Spirit Integration small groups.</p>
-        <a href="#work">More on teaching &rarr;</a>
+        <h3>Programs</h3>
+        <p>Multi-week programs and workshops, including The Practice Path, a 16-class somatic education curriculum.</p>
+        <a href="#writing">Selected programs &rarr;</a>
       </div>
       <div class="offer reveal" style="--i:2">
         <div class="offer-num">03</div>
-        <h3>Research</h3>
-        <p>First-person and qualitative inquiry into embodiment, habit, and the relational body, including the Self-Emergence Framework.</p>
-        <a href="#writing">Selected work &rarr;</a>
+        <h3>Mentorship</h3>
+        <p>Doctoral advising and methodology support, graduate teaching at Saybrook University, and Mind-Body-Spirit Integration small groups.</p>
+        <a href="#work">More on teaching &rarr;</a>
       </div>
       <div class="offer reveal" style="--i:3">
         <div class="offer-num">04</div>
-        <h3>Talks &amp; collaboration</h3>
-        <p>Invited lectures, workshops, and research partnerships for programs and practitioners.</p>
-        <a href="#contact">Get in touch &rarr;</a>
+        <h3>Speaking</h3>
+        <p>Invited lectures, talks, and workshops for programs, conferences, and communities.</p>
+        <a href="#contact">Invite me to speak &rarr;</a>
       </div>
     </div>
   </div>
