@@ -4,540 +4,284 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Katie Scanlon Cooley, PhD</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Katie Scanlon Cooley, PhD — embodied, relational practice and research. Katonah Yoga® teacher at Joy Yoga Project, Spokane, and faculty at Saybrook University.">
+<link rel="stylesheet" href="https://use.typekit.net/cxm1jnk.css">
 <style>
   :root {
-    --ink: #1a1a1a;
-    --ink-soft: #555555;
+    --ink: #111111;
+    --ink-soft: #4a4a4a;
     --paper: #ffffff;
-    --paper-alt: #f3f3f2;
-    --accent: #8a3a2a;
-    --accent-soft: #b85a3e;
-    --line: #e5e5e3;
+    --mist: #e4e4e6;            /* matches the studio photo background */
+    --teal: #0e6b6b;
+    --teal-deep: #0a4f50;
+    --teal-light: #8fd0cb;
+    --teal-tint: #eef6f5;
+    --line: #e3e3e1;
+    --head: 'futura-pt', 'Futura PT', Futura, 'Century Gothic', sans-serif;
+    --body: 'gill-sans-nova', 'Gill Sans Nova', 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body {
-    font-family: 'Inter', -apple-system, sans-serif;
+    font-family: var(--body);
     color: var(--ink);
     background: var(--paper);
     line-height: 1.6;
-    font-weight: 400;
+    font-size: 1.06rem;
     -webkit-font-smoothing: antialiased;
   }
-  .serif { font-family: 'Fraunces', Georgia, serif; }
+  img { max-width: 100%; display: block; }
+  .container { max-width: 1240px; margin: 0 auto; padding: 0 2.5rem; }
+  section { padding: 7rem 0; }
+
+  /* Shared type */
+  .kicker {
+    font-family: var(--head);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 0.78rem;
+    color: var(--teal);
+    margin-bottom: 1.5rem;
+  }
+  .big {
+    font-family: var(--head);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    line-height: 1.02;
+    font-size: clamp(2.1rem, 5vw, 4.25rem);
+    margin-bottom: 2.5rem;
+  }
+  .arrow-link {
+    display: inline-block;
+    font-family: var(--head);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.8rem;
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 2px solid var(--teal);
+    padding-bottom: 3px;
+    transition: color .2s, border-color .2s, letter-spacing .3s;
+  }
+  .arrow-link:hover { color: var(--teal); letter-spacing: 0.2em; }
 
   /* Nav */
   nav {
-    position: sticky;
-    top: 0;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(12px);
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(255,255,255,0.94);
+    backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--line);
-    z-index: 100;
-    padding: 1.25rem 0;
   }
-  nav .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 2rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
+  nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 1.1rem; padding-bottom: 1.1rem; }
   nav .logo {
-    font-family: 'Fraunces', serif;
-    font-size: 1.05rem;
-    font-weight: 500;
-    letter-spacing: 0.02em;
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.14em; font-size: 0.92rem; color: var(--ink); text-decoration: none;
   }
-  nav ul { list-style: none; display: flex; gap: 2.5rem; }
-  nav a {
-    color: var(--ink);
-    text-decoration: none;
-    font-size: 0.9rem;
-    font-weight: 400;
-    letter-spacing: 0.03em;
-    transition: color 0.2s;
+  nav .logo span { color: var(--teal); }
+  nav ul { list-style: none; display: flex; gap: 2.25rem; }
+  nav ul a {
+    font-family: var(--head); font-weight: 500; text-transform: uppercase;
+    letter-spacing: 0.14em; font-size: 0.76rem; color: var(--ink); text-decoration: none;
+    position: relative;
   }
-  nav a:hover { color: var(--accent); }
+  nav ul a::after {
+    content: ''; position: absolute; left: 0; right: 100%; bottom: -6px; height: 2px;
+    background: var(--teal); transition: right .3s ease;
+  }
+  nav ul a:hover::after { right: 0; }
 
   /* Hero */
-  .hero {
-    padding: 7rem 2rem 6rem;
-    max-width: 1200px;
-    margin: 0 auto;
+  .hero { background: var(--mist); position: relative; overflow: hidden; }
+  .hero-text { position: relative; z-index: 2; padding-top: 6rem; }
+  .hero h1 {
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(2.4rem, 6.2vw, 5.6rem); line-height: 0.98; letter-spacing: 0.005em;
+    max-width: 15ch; margin-bottom: 1.75rem;
   }
-  .hero-top {
-    display: grid;
-    grid-template-columns: 1fr 1.05fr;
-    gap: 3.5rem;
-    align-items: center;
-  }
-  .hero-figure { margin: 0; }
-  .hero-photo {
-    display: block;
-    width: 100%;
-    height: auto;
+  .hero h1 .accent { color: var(--teal); }
+  .hero .lead { font-size: clamp(1.1rem, 1.6vw, 1.35rem); max-width: 40ch; color: var(--ink); line-height: 1.5; }
+  .hero-figure { position: relative; margin-top: -9vw; z-index: 1; }
+  .hero-figure img {
+    width: 100%; height: auto;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%);
+            mask-image: linear-gradient(to bottom, transparent 0, #000 22%);
+    animation: settle 2.4s cubic-bezier(.2,.7,.2,1) both;
   }
   .hero-figure figcaption {
-    font-family: 'Fraunces', serif;
-    font-weight: 300;
-    font-size: 1.05rem;
-    color: var(--ink-soft);
-    margin-top: 0.9rem;
-    text-align: right;
+    position: absolute; right: 2.5rem; bottom: 1.5rem;
+    font-family: var(--head); font-weight: 500; text-transform: uppercase;
+    letter-spacing: 0.16em; font-size: 0.72rem; color: var(--ink-soft);
   }
-  .hero-figure figcaption a {
-    color: inherit;
-    text-decoration: none;
-    border-bottom: 1px solid var(--line);
-  }
-  .hero-figure figcaption a:hover { color: var(--accent); border-bottom-color: var(--accent); }
-  .hero .eyebrow {
-    text-transform: uppercase;
-    font-size: 0.78rem;
-    letter-spacing: 0.18em;
-    color: var(--accent);
-    margin-bottom: 2rem;
-    font-weight: 500;
-  }
-  .hero h1 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.9rem, 4vw, 3.4rem);
-    font-weight: 300;
-    line-height: 1.15;
-    letter-spacing: -0.015em;
-    margin-bottom: 1.75rem;
-    max-width: 22ch;
-  }
-  .hero h1 em {
-    font-style: italic;
-    font-weight: 400;
-  }
-  .hero .lead {
-    font-size: 1rem;
-    color: var(--ink-soft);
-    max-width: 60ch;
-    font-weight: 400;
-    line-height: 1.65;
-  }
-  .hero .lead + .lead { margin-top: 1rem; }
-  .hero .credentials {
-    margin-top: 3rem;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 2rem 3rem;
-    padding-top: 2.5rem;
-    border-top: 1px solid var(--line);
-  }
-  .hero .cv-link {
-    margin-top: 2rem;
-    display: inline-block;
-    font-size: 0.82rem;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    color: var(--accent);
-    text-decoration: none;
-    font-weight: 500;
-    border-bottom: 1px solid var(--accent);
-    padding-bottom: 2px;
-  }
-  .hero .cv-link:hover { color: var(--ink); border-bottom-color: var(--ink); }
-  .hero .cred {
-    font-size: 0.85rem;
-  }
-  .hero .cred .label {
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--ink-soft);
-    font-size: 0.72rem;
-    margin-bottom: 0.35rem;
-    font-weight: 500;
-  }
-  .hero .cred .value {
-    font-family: 'Fraunces', serif;
-    font-size: 1.05rem;
-  }
+  .hero-figure figcaption a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--teal); }
+  @keyframes settle { from { transform: scale(1.04); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 
-  /* Section base */
-  section { padding: 6rem 2rem; }
-  .container { max-width: 1200px; margin: 0 auto; }
-  .section-label {
-    text-transform: uppercase;
-    font-size: 0.75rem;
-    letter-spacing: 0.18em;
-    color: var(--accent);
-    font-weight: 500;
-    margin-bottom: 1.5rem;
+  /* Credentials band */
+  .creds { background: var(--ink); color: var(--paper); padding: 3rem 0; }
+  .creds .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem 3rem; align-items: end; }
+  .cred .label {
+    font-family: var(--head); font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.2em; font-size: 0.68rem; color: var(--teal-light); margin-bottom: 0.45rem;
   }
-  .section-title {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.6rem, 2.8vw, 2.15rem);
-    font-weight: 400;
-    line-height: 1.2;
-    letter-spacing: -0.01em;
-    margin-bottom: 2.5rem;
-    max-width: 28ch;
-  }
+  .cred .value { font-size: 1.1rem; }
+  .creds .arrow-link { color: var(--paper); border-bottom-color: var(--teal-light); }
+  .creds .arrow-link:hover { color: var(--teal-light); }
 
-  /* About */
-  .about { background: var(--paper-alt); }
-  .about .grid {
-    display: grid;
-    grid-template-columns: 240px 1fr;
-    gap: 4rem;
-    align-items: start;
+  /* Statement */
+  .statement .grid { display: grid; grid-template-columns: 300px 1fr; gap: 5rem; align-items: center; }
+  .statement .photo { width: 300px; aspect-ratio: 1/1; object-fit: cover; }
+  .statement blockquote {
+    font-size: clamp(1.5rem, 2.6vw, 2.2rem); line-height: 1.35; color: var(--ink);
+    margin-bottom: 2.25rem; max-width: 30ch;
   }
- .about .photo {
-  aspect-ratio: 1/1;
-  width: 240px;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 2px;
-  display: block;
+  .statement blockquote::before {
+    content: ''; display: block; width: 64px; height: 4px; background: var(--teal); margin-bottom: 2rem;
   }
-  .about p {
-    font-size: 0.94rem;
-    color: var(--ink-soft);
-    margin-bottom: 1.35rem;
-    max-width: 64ch;
-    line-height: 1.7;
-  }
-  .about p:first-of-type {
-    font-size: 1.05rem;
-    color: var(--ink);
-    font-weight: 400;
-    line-height: 1.55;
-  }
-  .about p.about-statement {
-    font-family: 'Fraunces', serif;
-    font-weight: 300;
-    font-size: clamp(1.3rem, 2.2vw, 1.75rem);
-    line-height: 1.45;
-    letter-spacing: -0.01em;
-    color: var(--ink);
-    max-width: 34ch;
-    margin-bottom: 2rem;
-  }
-  .about-link {
-    display: inline-block;
-    font-size: 0.82rem;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    font-weight: 500;
-    color: var(--accent);
-    text-decoration: none;
-    border-bottom: 1px solid var(--accent);
-    padding-bottom: 2px;
-  }
-  .about-link:hover { color: var(--ink); border-bottom-color: var(--ink); }
-  .about p a {
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid var(--accent);
-  }
-  .about p a:hover { color: var(--accent); }
 
   /* Ways to work with me */
-  .offer-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid var(--line);
-    margin-top: 1rem;
-  }
+  .offerings { background: var(--teal); color: var(--paper); }
+  .offerings .kicker { color: var(--teal-light); }
+  .offer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
   .offer {
-    padding: 2.5rem 2rem 2.5rem 0;
-    border-right: 1px solid var(--line);
-    display: flex;
-    flex-direction: column;
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 2.25rem 1.75rem 2rem;
+    display: flex; flex-direction: column;
+    transition: background .3s, transform .3s, border-color .3s;
   }
-  .offer + .offer { padding-left: 2rem; }
-  .offer:last-child { border-right: none; padding-right: 0; }
-  .offer-num {
-    font-family: 'Fraunces', serif;
-    font-style: italic;
-    font-size: 0.9rem;
-    color: var(--accent);
-    margin-bottom: 1.25rem;
-  }
+  .offer:hover { background: var(--teal-deep); border-color: var(--teal-light); transform: translateY(-6px); }
+  .offer-num { font-family: var(--head); font-weight: 700; font-size: 2.6rem; line-height: 1; color: var(--teal-light); margin-bottom: 1.5rem; }
   .offer h3 {
-    font-family: 'Fraunces', serif;
-    font-weight: 400;
-    font-size: 1.3rem;
-    line-height: 1.25;
-    margin-bottom: 0.9rem;
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.06em; font-size: 1.2rem; line-height: 1.2; margin-bottom: 1rem;
   }
-  .offer p {
-    font-size: 0.9rem;
-    color: var(--ink-soft);
-    line-height: 1.65;
-    margin-bottom: 1.5rem;
-    flex: 1;
-  }
+  .offer p { font-size: 1rem; line-height: 1.6; color: rgba(255,255,255,0.88); margin-bottom: 1.75rem; flex: 1; }
   .offer a {
-    align-self: flex-start;
-    color: var(--ink);
-    text-decoration: none;
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    font-weight: 500;
-    border-bottom: 1px solid var(--accent);
-    padding-bottom: 2px;
+    align-self: flex-start; color: var(--paper); text-decoration: none;
+    font-family: var(--head); font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.72rem;
+    border-bottom: 2px solid var(--teal-light); padding-bottom: 3px;
   }
-  .offer a:hover { color: var(--accent); }
 
   /* My path */
-  .path { background: var(--paper-alt); }
-  .path-list { list-style: none; margin-top: 1rem; }
+  .path-list { list-style: none; border-top: 2px solid var(--ink); }
   .path-list li {
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    gap: 2rem;
-    padding: 1.75rem 0;
-    border-top: 1px solid var(--line);
-    align-items: baseline;
+    display: grid; grid-template-columns: 280px 1fr; gap: 2.5rem;
+    padding: 2.25rem 0; border-bottom: 1px solid var(--line); align-items: baseline;
   }
-  .path-list li:last-child { border-bottom: 1px solid var(--line); }
   .path-when {
-    font-family: 'Fraunces', serif;
-    font-size: 1.3rem;
-    font-weight: 300;
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1; letter-spacing: 0.02em;
   }
-  .path-list p {
-    font-size: 1rem;
-    color: var(--ink-soft);
-    line-height: 1.65;
-    max-width: 60ch;
-  }
-  .path-list a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent); }
-  .path-list a:hover { color: var(--accent); }
-  @media (max-width: 1000px) {
-    .offer-grid { grid-template-columns: repeat(2, 1fr); }
-    .offer { border-bottom: 1px solid var(--line); }
-    .offer:nth-child(2) { border-right: none; padding-right: 0; }
-    .offer:nth-child(3) { padding-left: 0; }
-  }
-  @media (max-width: 640px) {
-    .offer-grid { grid-template-columns: 1fr; }
-    .offer, .offer + .offer { padding: 2rem 0; border-right: none; }
-    .path-list li { grid-template-columns: 1fr; gap: 0.4rem; }
-  }
-
-  /* Work areas */
-  .work .areas {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0;
-    border-top: 1px solid var(--line);
-  }
-  .area {
-    padding: 3rem 2.5rem 3rem 0;
-    border-bottom: 1px solid var(--line);
-    border-right: 1px solid var(--line);
-    transition: background 0.3s;
-  }
-  .area:last-child { border-right: none; padding-right: 0; }
-  .area:nth-child(2) { padding-left: 2.5rem; }
-  .area:nth-child(3) { padding-left: 2.5rem; }
-  .area .number {
-    font-family: 'Fraunces', serif;
-    font-size: 0.9rem;
-    color: var(--accent);
-    margin-bottom: 1.5rem;
-    font-style: italic;
-  }
-  .area h3 {
-    font-family: 'Fraunces', serif;
-    font-size: 1.35rem;
-    font-weight: 400;
-    margin-bottom: 1rem;
-    line-height: 1.25;
-  }
-  .area p {
-    color: var(--ink-soft);
-    margin-bottom: 1.25rem;
-    font-size: 0.88rem;
-    line-height: 1.65;
-  }
-  .area a {
-    color: var(--ink);
-    text-decoration: none;
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    border-bottom: 1px solid var(--accent);
-    padding-bottom: 2px;
-    font-weight: 500;
-  }
-  .area a:hover { color: var(--accent); }
-  .area .area-sub {
-    font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.14em;
-    color: var(--ink); margin: 1.75rem 0 0.5rem;
-  }
+  .path-list li:hover .path-when { color: var(--teal); }
+  .path-when { transition: color .3s; }
+  .path-list p { font-size: 1.12rem; color: var(--ink-soft); max-width: 56ch; }
+  .path-list a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--teal); }
 
   /* Book */
-  .book { background: var(--paper); }
-  .book .grid {
-    display: grid; grid-template-columns: 240px 1fr; gap: 4rem; align-items: start;
+  .book { background: var(--teal-tint); }
+  .book .grid { display: grid; grid-template-columns: 300px 1fr; gap: 5rem; align-items: center; }
+  .book .cover { width: 300px; box-shadow: 0 24px 48px rgba(10,79,80,0.22); transition: transform .4s; }
+  .book .cover:hover { transform: rotate(-1.5deg) translateY(-6px); }
+  .book h3 {
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(1.8rem, 3.4vw, 2.8rem); line-height: 1.02; margin-bottom: 0.75rem;
   }
-  .book .cover { width: 240px; height: auto; display: block; box-shadow: 0 12px 32px rgba(26,26,26,0.12); }
-  .book h3 { font-family: 'Fraunces', serif; font-size: 1.6rem; font-weight: 400; line-height: 1.2; margin-bottom: 0.4rem; }
-  .book .subtitle { font-size: 0.95rem; color: var(--ink-soft); margin-bottom: 1.5rem; }
-  .book p { font-size: 0.94rem; color: var(--ink-soft); line-height: 1.7; max-width: 60ch; margin-bottom: 1.25rem; }
-  .book .pub { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-soft); }
-  .book .actions a {
-    display: inline-block; margin: 0.5rem 1.75rem 0 0;
-    color: var(--ink); text-decoration: none; font-size: 0.85rem;
-    text-transform: uppercase; letter-spacing: 0.12em; border-bottom: 1px solid var(--accent);
+  .book .subtitle { font-size: 1.15rem; color: var(--teal-deep); margin-bottom: 1.75rem; }
+  .book p { color: var(--ink-soft); max-width: 58ch; margin-bottom: 1.5rem; }
+  .book .pub { font-family: var(--head); font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.75rem; color: var(--ink-soft); }
+
+  /* Teaching & research detail */
+  .work .areas { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; }
+  .area .num { font-family: var(--head); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal); margin-bottom: 1rem; }
+  .area h3 {
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.08; margin-bottom: 1.5rem;
   }
-  .book .actions a:hover { color: var(--accent); }
-  @media (max-width: 720px) {
-    .book .grid { grid-template-columns: 1fr; gap: 2rem; }
-    .book .cover { width: 180px; }
+  .area p { color: var(--ink-soft); margin-bottom: 1.15rem; font-size: 1rem; }
+  .area p strong { color: var(--ink); }
+  .area .sub {
+    font-family: var(--head); font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em;
+    font-size: 0.7rem; color: var(--ink); margin: 2rem 0 0.6rem; padding-top: 1.25rem; border-top: 1px solid var(--line);
   }
 
   /* Selected work */
   .selected { background: var(--ink); color: var(--paper); }
-  .selected .section-label { color: var(--accent-soft); }
-  .selected .section-title { color: var(--paper); }
-  .selected .items-label {
-    font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.16em;
-    color: var(--accent-soft); margin: 2.5rem 0 0.75rem;
-  }
-  .selected .items + .items-label { margin-top: 3.5rem; }
-  .selected .items {
-    display: grid;
-    gap: 0;
+  .selected .kicker { color: var(--teal-light); }
+  .items-label {
+    font-family: var(--head); font-weight: 600; text-transform: uppercase; letter-spacing: 0.2em;
+    font-size: 0.72rem; color: var(--teal-light); margin: 3rem 0 0.5rem;
   }
   .item {
-    display: grid;
-    grid-template-columns: 0.4fr 2fr 0.6fr;
-    gap: 2rem;
-    padding: 2rem 0;
-    border-top: 1px solid rgba(255,255,255,0.12);
-    align-items: baseline;
+    display: grid; grid-template-columns: 120px 1fr 260px; gap: 2rem;
+    padding: 1.75rem 0; border-top: 1px solid rgba(255,255,255,0.14); align-items: baseline;
+    transition: background .3s, padding .3s;
   }
-  .item:last-child { border-bottom: 1px solid rgba(255,255,255,0.12); }
-  .item .year {
-    font-family: 'Fraunces', serif;
-    color: var(--accent-soft);
-    font-size: 0.95rem;
-  }
-  .item .title {
-    font-family: 'Fraunces', serif;
-    font-size: 1.1rem;
-    font-weight: 400;
-    line-height: 1.4;
-  }
-  .item .title em { font-style: italic; }
-  .item .meta {
-    font-size: 0.85rem;
-    color: rgba(255,255,255,0.6);
-    text-align: right;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-  }
-  .item-actions {
-    margin-top: 0.7rem;
-    display: flex;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    align-items: baseline;
-  }
+  .items .item:last-child { border-bottom: 1px solid rgba(255,255,255,0.14); }
+  .item:hover { background: rgba(255,255,255,0.03); padding-left: 0.75rem; }
+  .item .year { font-family: var(--head); font-weight: 700; color: var(--teal-light); font-size: 1rem; letter-spacing: 0.04em; }
+  .item .title { font-size: 1.15rem; line-height: 1.45; }
+  .item .meta { font-size: 0.8rem; color: rgba(255,255,255,0.6); text-align: right; text-transform: uppercase; letter-spacing: 0.1em; }
+  .item-actions { margin-top: 0.75rem; display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: baseline; }
   .item-action {
-    font-family: 'Inter', sans-serif;
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    color: var(--accent-soft);
-    text-decoration: none;
-    font-weight: 500;
-    border-bottom: 1px solid rgba(184, 90, 62, 0.4);
-    padding-bottom: 2px;
+    font-family: var(--head); font-weight: 600; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.15em;
+    color: var(--teal-light); text-decoration: none; border-bottom: 1px solid rgba(143,208,203,0.5); padding-bottom: 2px;
   }
   .item-action:hover { color: var(--paper); border-bottom-color: var(--paper); }
-  .item-note {
-    font-family: 'Inter', sans-serif;
-    font-size: 0.75rem;
-    color: rgba(255,255,255,0.45);
-    font-style: italic;
-    letter-spacing: 0;
-    text-transform: none;
-  }
+  .item-note { font-size: 0.82rem; color: rgba(255,255,255,0.5); }
 
   /* CTA */
-  .cta {
-    text-align: center;
-    padding: 8rem 2rem;
-  }
-  .cta h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
-    font-weight: 300;
-    line-height: 1.2;
-    margin-bottom: 1.75rem;
-    max-width: 24ch;
-    margin-left: auto;
-    margin-right: auto;
-    letter-spacing: -0.01em;
-  }
-  .cta h2 em { font-style: italic; }
-  .cta p {
-    font-size: 0.95rem;
-    color: var(--ink-soft);
-    max-width: 54ch;
-    margin: 0 auto 2.5rem;
-    font-weight: 400;
-    line-height: 1.7;
-  }
+  .cta { background: var(--teal); color: var(--paper); text-align: center; padding: 8rem 0; }
+  .cta .big { margin-left: auto; margin-right: auto; max-width: 16ch; }
+  .cta p { max-width: 56ch; margin: 0 auto 2.75rem; color: rgba(255,255,255,0.9); font-size: 1.1rem; }
   .button {
-    display: inline-block;
-    background: var(--ink);
-    color: var(--paper);
-    padding: 1.1rem 2.5rem;
-    text-decoration: none;
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.18em;
-    font-weight: 500;
-    transition: background 0.2s;
+    display: inline-block; background: var(--paper); color: var(--ink); padding: 1.15rem 2.75rem;
+    font-family: var(--head); font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.82rem;
+    text-decoration: none; transition: background .25s, color .25s, transform .25s;
   }
-  .button:hover { background: var(--accent); }
+  .button:hover { background: var(--ink); color: var(--paper); transform: translateY(-3px); }
 
   /* Footer */
-  footer {
-    border-top: 1px solid var(--line);
-    padding: 3rem 2rem 2rem;
-    background: var(--paper-alt);
-  }
-  footer .container {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 2rem;
-    font-size: 0.85rem;
-    color: var(--ink-soft);
-  }
-  footer .name { font-family: 'Fraunces', serif; font-size: 1rem; color: var(--ink); }
-  footer a { color: var(--ink-soft); text-decoration: none; }
-  footer a:hover { color: var(--accent); }
+  footer { background: var(--ink); color: rgba(255,255,255,0.7); padding: 3.5rem 0 2.5rem; font-size: 0.95rem; }
+  footer .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem; }
+  footer .name { font-family: var(--head); font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--paper); }
+  footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+  footer a:hover { color: var(--teal-light); }
 
+  /* Movement */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  .stagger > * { transition-delay: calc(var(--i, 0) * 110ms); }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .hero-figure img { animation: none; }
+    .offer:hover, .button:hover, .book .cover:hover { transform: none; }
+  }
+
+  /* Responsive */
+  @media (max-width: 1000px) {
+    .offer-grid { grid-template-columns: repeat(2, 1fr); }
+    .work .areas { grid-template-columns: 1fr; gap: 4rem; }
+    .item { grid-template-columns: 90px 1fr; }
+    .item .meta { grid-column: 2; text-align: left; }
+  }
   @media (max-width: 768px) {
+    .container { padding: 0 1.5rem; }
+    section { padding: 4.5rem 0; }
     nav ul { display: none; }
-    .hero { padding: 4rem 1.5rem 3rem; }
-    .hero-top { grid-template-columns: 1fr; gap: 2.5rem; }
-    section { padding: 4rem 1.5rem; }
-    .about .grid { grid-template-columns: 1fr; gap: 2rem; }
-    .about .photo { width: 180px; }
-    .work .areas { grid-template-columns: 1fr; }
-    .area { padding: 2.5rem 0 !important; border-right: none !important; }
-    .item { grid-template-columns: 1fr; gap: 0.5rem; }
-    .item .meta { text-align: left; }
+    .hero-text { padding-top: 3.5rem; }
+    .hero-figure { margin-top: 1rem; }
+    .hero-figure img { -webkit-mask-image: none; mask-image: none; }
+    .hero-figure figcaption { position: static; padding: 0.75rem 1.5rem 1.25rem; }
+    .statement .grid, .book .grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .statement .photo, .book .cover { width: 200px; }
+    .path-list li { grid-template-columns: 1fr; gap: 0.6rem; }
+  }
+  @media (max-width: 560px) {
+    .offer-grid { grid-template-columns: 1fr; }
+    .item { grid-template-columns: 1fr; gap: 0.4rem; }
+    .item .meta { grid-column: 1; }
   }
 </style>
 </head>
@@ -545,7 +289,7 @@
 
 <nav>
   <div class="container">
-    <div class="logo">Katie Scanlon Cooley<span style="color: var(--ink-soft); font-weight: 400;">, PhD</span></div>
+    <a class="logo" href="#top">Katie Scanlon Cooley<span>, PhD</span></a>
     <ul>
       <li><a href="#offerings">Work with me</a></li>
       <li><a href="#path">Path</a></li>
@@ -556,20 +300,20 @@
   </div>
 </nav>
 
-<header class="hero">
-  <div class="hero-top">
-    <div class="hero-text">
-      <div class="eyebrow">Embodied &middot; Relational &middot; Katonah Yoga&reg;</div>
-      <h1>Embodiment, psychology, and the <em>science</em> of the lived body.</h1>
-      <p class="lead">I explore how lived bodily experience shapes psychological life, perception, and the possibilities for being.</p>
-    </div>
-    <figure class="hero-figure">
-      <img class="hero-photo" src="hero.jpg" width="1600" height="973" alt="Katie Scanlon Cooley in a supine yoga posture, one knee drawn in, a wooden block beneath her sacrum">
-      <figcaption>Katie Cooley at <a href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Joy Yoga Project</a>, Spokane, WA</figcaption>
-    </figure>
+<header class="hero" id="top">
+  <div class="container hero-text">
+    <div class="kicker">Embodied &middot; Relational &middot; Katonah Yoga&reg;</div>
+    <h1>Embodiment, psychology, and the <span class="accent">science</span> of the lived body.</h1>
+    <p class="lead">I explore how lived bodily experience shapes psychological life, perception, and the possibilities for being.</p>
   </div>
+  <figure class="hero-figure">
+    <img src="hero-wide.jpg" width="2400" height="1460" alt="Katie Scanlon Cooley in a supine yoga posture, one knee drawn in, a wooden block beneath her sacrum">
+    <figcaption>Katie Cooley at <a href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Joy Yoga Project</a>, Spokane, WA</figcaption>
+  </figure>
+</header>
 
-  <div class="credentials">
+<div class="creds">
+  <div class="container row">
     <div class="cred">
       <div class="label">Certification</div>
       <div class="value">Katonah Yoga&reg; Center &middot; 2024</div>
@@ -586,46 +330,45 @@
       <div class="label">Based in</div>
       <div class="value">Spokane, WA</div>
     </div>
+    <a href="Katherine-Scanlon-Cooley-CV.pdf" class="arrow-link">Download full CV &rarr;</a>
   </div>
-  <a href="Katherine-Scanlon-Cooley-CV.pdf" class="cv-link">Download full CV &rarr;</a>
-</header>
+</div>
 
-<section id="about" class="about">
-  <div class="container">
-    <div class="grid">
-      <img class="photo" src="IMG_5264.jpg" alt="Dr. Katie Scanlon Cooley"></div>
-      <div>
-        <div class="section-label">About</div>
-        <p class="about-statement">Our body is the most immediate link we have to our states of mind. In my teaching and research, I share the tools and practices that have created volume, capacity, and ease in my life, inspired by my teachers, my peers, and the teachings themselves.</p>
-        <a class="about-link" href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Classes with me at Joy Yoga Project &rarr;</a>
-      </div>
+<section id="about" class="statement">
+  <div class="container grid">
+    <img class="photo reveal" src="IMG_5264.jpg" alt="Dr. Katie Scanlon Cooley">
+    <div class="reveal">
+      <div class="kicker">About</div>
+      <blockquote>Our body is the most immediate link we have to our states of mind. In my teaching and research, I share the tools and practices that have created volume, capacity, and ease in my life, inspired by my teachers, my peers, and the teachings themselves.</blockquote>
+      <a class="arrow-link" href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Classes with me at Joy Yoga Project &rarr;</a>
     </div>
   </div>
 </section>
 
 <section id="offerings" class="offerings">
   <div class="container">
-    <div class="section-label">Ways to work with me</div>
-    <div class="offer-grid">
-      <div class="offer">
+    <div class="kicker reveal">Ways to work with me</div>
+    <h2 class="big reveal">Practice. Teaching. Research. Conversation.</h2>
+    <div class="offer-grid stagger">
+      <div class="offer reveal" style="--i:0">
         <div class="offer-num">01</div>
         <h3>Practice</h3>
         <p>Classes and small-group practice with Katie Cooley at Joy Yoga Project in Spokane, rooted in Katonah Yoga&reg;.</p>
         <a href="mailto:cooley.katherine@gmail.com?subject=Practice%20at%20Joy%20Yoga%20Project">By invitation &middot; Inquire &rarr;</a>
       </div>
-      <div class="offer">
+      <div class="offer reveal" style="--i:1">
         <div class="offer-num">02</div>
         <h3>Teaching &amp; mentorship</h3>
         <p>Graduate teaching at Saybrook University, doctoral advising and methodology support, and Mind-Body-Spirit Integration small groups.</p>
         <a href="#work">More on teaching &rarr;</a>
       </div>
-      <div class="offer">
+      <div class="offer reveal" style="--i:2">
         <div class="offer-num">03</div>
         <h3>Research</h3>
         <p>First-person and qualitative inquiry into embodiment, habit, and the relational body, including the Self-Emergence Framework.</p>
         <a href="#writing">Selected work &rarr;</a>
       </div>
-      <div class="offer">
+      <div class="offer reveal" style="--i:3">
         <div class="offer-num">04</div>
         <h3>Talks &amp; collaboration</h3>
         <p>Invited lectures, workshops, and research partnerships for programs and practitioners.</p>
@@ -637,21 +380,21 @@
 
 <section id="path" class="path">
   <div class="container">
-    <div class="section-label">My path</div>
+    <div class="kicker reveal">My path</div>
     <ol class="path-list">
-      <li>
+      <li class="reveal">
         <div class="path-when">Rowing</div>
         <p>College, then the US national team. My first education in the mind-body dialogue.</p>
       </li>
-      <li>
+      <li class="reveal">
         <div class="path-when">Yoga</div>
         <p>Years of practice and teaching, including Spokane Yoga Shala, then finding Katonah Yoga&reg; while researching somatic trauma. Certified 2024.</p>
       </li>
-      <li>
+      <li class="reveal">
         <div class="path-when">Scholarship</div>
         <p>Saybrook University faculty since 2020. PhD in Mind-Body Medicine, 2025.</p>
       </li>
-      <li>
+      <li class="reveal">
         <div class="path-when">Writing</div>
         <p><a href="#book"><em>The Song in Our Bones</em></a>, 2025.</p>
       </li>
@@ -662,47 +405,44 @@
 <!-- IN THEIR WORDS: add 2–3 quotes here when ready -->
 
 <section id="book" class="book">
-  <div class="container">
-    <div class="grid">
-      <img class="cover" src="song-in-our-bones-cover.jpg" alt="Cover of The Song in Our Bones by Katherine Cooley, PhD">
-      <div>
-        <div class="section-label">Book</div>
-        <h3>The Song in Our Bones</h3>
-        <div class="subtitle">Embodiment and the Mind-Body Practices of Katonah Yoga&reg;</div>
-        <p>An account of embodiment as an ongoing process, one involving biology, psychology, and environment, and of the practices that help us inhabit it. Written across years of teaching and doctoral research, it brings phenomenology and somatic inquiry together with the mind-body practices of Katonah Yoga&reg;.</p>
-        <p class="pub">Self-published &middot; 2025 &middot; Foreword by Dages Juvelier Keates</p>
-        <div class="actions">
-          <a href="https://www.songinourbones.com" target="_blank" rel="noopener">Read it at songinourbones.com &rarr;</a>
-        </div>
-      </div>
+  <div class="container grid">
+    <img class="cover reveal" src="song-in-our-bones-cover.jpg" alt="Cover of The Song in Our Bones by Katherine Cooley, PhD">
+    <div class="reveal">
+      <div class="kicker">Book</div>
+      <h3>The Song in Our Bones</h3>
+      <div class="subtitle">Embodiment and the Mind-Body Practices of Katonah Yoga&reg;</div>
+      <p>An account of embodiment as an ongoing process, one involving biology, psychology, and environment, and of the practices that help us inhabit it. Written across years of teaching and doctoral research, it brings phenomenology and somatic inquiry together with the mind-body practices of Katonah Yoga&reg;.</p>
+      <p class="pub">Self-published &middot; 2025 &middot; Foreword by Dages Juvelier Keates</p>
+      <p style="margin-top:1.75rem"><a class="arrow-link" href="https://www.songinourbones.com" target="_blank" rel="noopener">Read it at songinourbones.com &rarr;</a></p>
     </div>
   </div>
 </section>
 
 <section id="work" class="work">
   <div class="container">
+    <div class="kicker reveal">Teaching &amp; research</div>
     <div class="areas">
-      <div class="area">
-        <div class="number">01 &mdash; Teaching</div>
+      <div class="area reveal">
+        <div class="num">01 &mdash; Teaching</div>
         <h3>Teaching &amp; doctoral mentorship</h3>
         <p>My teaching begins with listening &mdash; to students, to the questions emerging in their work, and to the forms of knowing that are not yet fully articulated.</p>
         <p>My approach brings methodological rigor together with experiential learning, supporting students as they develop their scholarly voice and investigate the relationship between lived experience and theoretical understanding.</p>
-        <p class="area-sub">At Saybrook University, since 2020</p>
+        <p class="sub">At Saybrook University, since 2020</p>
         <p><strong>Courses:</strong> Imagery for Health; Mind-Body Therapies and Practices; Movement Modalities for Health; Evidence-Based Coaching; Intermediate and Advanced Integrative Wellness Coaching.</p>
         <p>Facilitator of the required Mind, Body, Spirit Integration groups since 2021. Faculty in the Consciousness, Spirituality, and Integrative Health doctoral program, advising students at the qualifying-essay stage. Dissertation committee methodologist.</p>
-        <p class="area-sub">Selected original curriculum</p>
+        <p class="sub">Selected original curriculum</p>
         <p><strong>The Practice Path</strong> &mdash; a 16-class somatic education program integrating phenomenology, Taoist philosophy, movement, reflective writing, and embodied inquiry. The curriculum explores how somatic resources can help reorganize perception and habitual patterns of responding.</p>
-        <a href="https://www.saybrook.edu/faculty/byname/katherine_cooley/" target="_blank" rel="noopener">Saybrook faculty page &rarr;</a>
+        <p style="margin-top:1.5rem"><a class="arrow-link" href="https://www.saybrook.edu/faculty/byname/katherine_cooley/" target="_blank" rel="noopener">Saybrook faculty page &rarr;</a></p>
       </div>
-      <div class="area">
-        <div class="number">02 &mdash; Research</div>
+      <div class="area reveal">
+        <div class="num">02 &mdash; Research</div>
         <h3>Embodied experience &amp; psychological life</h3>
         <p>My research asks how the felt, pre-reflective body can be known and articulated within rigorous inquiry.</p>
-        <p>My dissertation, a heuristic self-search inquiry into eating disorder recovery through yoga and somatic practice, found that recovery turned less on body image than on the prolonged censoring of emotion and its physiological consequences, a process I describe as <em>othering the body</em>. From it I developed the <strong>Self-Emergence Framework</strong>: emotional becoming, somatic becoming, bodily un-doing, and self-emergence.</p>
-        <p class="area-sub">Somatic lineage &amp; embodied inquiry</p>
+        <p>My dissertation, a heuristic self-search inquiry into eating disorder recovery through yoga and somatic practice, found that recovery turned less on body image than on the prolonged censoring of emotion and its physiological consequences, a process I describe as <strong>othering the body</strong>. From it I developed the <strong>Self-Emergence Framework</strong>: emotional becoming, somatic becoming, bodily un-doing, and self-emergence.</p>
+        <p class="sub">Somatic lineage &amp; embodied inquiry</p>
         <p>My work has been shaped by sustained study with the late Eleanor Criswell, EdD, in Somatic Yoga and Hanna Somatic Education, and by my engagement with Katonah Yoga&reg; and its Taoist philosophical foundations. These traditions inform my understanding of somatic practice as a means of investigating and reorganizing perception, habitual patterns, and embodied experience.</p>
         <p>I bring this lineage into conversation with phenomenology, qualitative research, and contemporary questions in somatic psychology.</p>
-        <a href="#writing">Read selected work &rarr;</a>
+        <p style="margin-top:1.5rem"><a class="arrow-link" href="#writing">Read selected work &rarr;</a></p>
       </div>
     </div>
   </div>
@@ -710,27 +450,25 @@
 
 <section id="writing" class="selected">
   <div class="container">
-    <div class="section-label">Selected Work</div>
-    <h2 class="section-title">Scholarship, curricula, and programs.</h2>
+    <div class="kicker reveal">Selected work</div>
+    <h2 class="big reveal">Scholarship, curricula, and programs.</h2>
 
     <div class="items-label">Publications &amp; scholarship</div>
     <div class="items">
-      <div class="item">
+      <div class="item reveal">
         <div class="year">In prep.</div>
         <div class="title">Beyond Co-Researchers: Heuristic Self-Search Inquiry and the Contributions of Sandy Sela-Smith</div>
         <div class="meta">Manuscript &middot; <em>Journal of Humanistic Psychology</em></div>
       </div>
-      <div class="item">
+      <div class="item reveal">
         <div class="year">2025</div>
         <div class="title">
           <em>The Song in Our Bones:</em> Embodiment and the Mind&ndash;Body Practices of Katonah Yoga&reg;
-          <div class="item-actions">
-            <a href="#book" class="item-action">About the book &rarr;</a>
-          </div>
+          <div class="item-actions"><a href="#book" class="item-action">About the book &rarr;</a></div>
         </div>
         <div class="meta">Book &middot; Self-published</div>
       </div>
-      <div class="item">
+      <div class="item reveal">
         <div class="year">2025</div>
         <div class="title">
           A Heuristic Self-Search Inquiry into an Embodied Approach in the Experience of Eating Disorder Recovery
@@ -741,13 +479,11 @@
         </div>
         <div class="meta">Doctoral dissertation &middot; Saybrook University</div>
       </div>
-      <div class="item">
+      <div class="item reveal">
         <div class="year">2023</div>
         <div class="title">
           Breathing Practices for Stress and Anxiety Reduction: Conceptual Framework of Implementation Guidelines Based on a Systematic Review of the Published Literature
-          <div class="item-actions">
-            <a href="https://doi.org/10.3390/brainsci13121612" target="_blank" rel="noopener" class="item-action">Read the article &rarr;</a>
-          </div>
+          <div class="item-actions"><a href="https://doi.org/10.3390/brainsci13121612" target="_blank" rel="noopener" class="item-action">Read the article &rarr;</a></div>
         </div>
         <div class="meta"><em>Brain Sciences</em>, 13(12) &middot; Peer-reviewed, co-author</div>
       </div>
@@ -755,27 +491,27 @@
 
     <div class="items-label">Curricula &amp; programs</div>
     <div class="items">
-      <div class="item">
+      <div class="item reveal">
         <div class="year">2026</div>
         <div class="title">The Practice Path: A 16-Class Somatic Education Curriculum</div>
         <div class="meta">Designer &amp; instructor &middot; Joy Yoga Project</div>
       </div>
-      <div class="item">
+      <div class="item reveal">
         <div class="year">2021&ndash;</div>
         <div class="title">Mind, Body, Spirit Integration Seminar</div>
         <div class="meta">Facilitator &middot; Saybrook University</div>
       </div>
-      <div class="item">
+      <div class="item reveal">
         <div class="year">2015&ndash;25</div>
         <div class="title">Year of Mindfulness / Mindful Body</div>
         <div class="meta">Year-long programs &middot; Spokane</div>
       </div>
-      <div class="item">
+      <div class="item reveal">
         <div class="year">2022&ndash;23</div>
         <div class="title">Somatic Grief Work Series</div>
         <div class="meta">Program developer &amp; facilitator</div>
       </div>
-      <div class="item">
+      <div class="item reveal">
         <div class="year">2018</div>
         <div class="title">The Complete Back, informed by Hanna Somatic Education</div>
         <div class="meta">Program developer &amp; facilitator</div>
@@ -786,9 +522,9 @@
 
 <section id="contact" class="cta">
   <div class="container">
-    <h2>Interested in working together?</h2>
-    <p>I welcome inquiries from students and practitioners interested in practice, and from faculty, programs, and doctoral researchers whose work touches embodiment, qualitative and first-person methods, or somatic education &mdash; including research collaboration, invited lectures, and teaching.</p>
-    <a href="mailto:cooley.katherine@gmail.com" class="button">Get in touch</a>
+    <h2 class="big reveal">Interested in working together?</h2>
+    <p class="reveal">I welcome inquiries from students and practitioners interested in practice, and from faculty, programs, and doctoral researchers whose work touches embodiment, qualitative and first-person methods, or somatic education &mdash; including research collaboration, invited lectures, and teaching.</p>
+    <a href="mailto:cooley.katherine@gmail.com" class="button reveal">Get in touch</a>
   </div>
 </section>
 
@@ -800,6 +536,7 @@
     </div>
     <div>
       <a href="https://www.joyyogaproject.com">Joy Yoga Project</a> &nbsp;&middot;&nbsp;
+      <a href="https://www.songinourbones.com">The Song in Our Bones</a> &nbsp;&middot;&nbsp;
       <a href="https://www.linkedin.com/in/scanloncooley">LinkedIn</a> &nbsp;&middot;&nbsp;
       <a href="https://www.saybrook.edu/faculty/byname/katherine_cooley/">Saybrook Faculty</a>
     </div>
@@ -807,5 +544,17 @@
   </div>
 </footer>
 
+<script>
+  (function () {
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (e) { io.observe(e); });
+  })();
+</script>
 </body>
 </html>
