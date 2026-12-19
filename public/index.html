@@ -310,6 +310,12 @@
   footer .name { font-family: var(--head); font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--paper); }
   footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
   footer a:hover { color: var(--teal-light); }
+  footer .footer-cta {
+    display: inline-block; margin: 1.1rem 0 0.4rem;
+    font-family: var(--head); font-weight: 700; text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.8rem;
+    color: var(--paper); border-bottom: 2px solid var(--teal-light); padding-bottom: 3px;
+  }
+  footer .footer-cta:hover { color: var(--teal-light); }
 
   /* Movement */
   .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
@@ -638,18 +644,11 @@
   </div>
 </section>
 
-<section id="contact" class="cta">
-  <div class="container">
-    <h2 class="big reveal">Interested in working together?</h2>
-    <p class="reveal">I welcome inquiries from students and practitioners interested in practice, and from faculty, programs, and doctoral researchers whose work touches embodiment, qualitative and first-person methods, or somatic education &mdash; including research collaboration, invited lectures, and teaching.</p>
-    <a href="mailto:cooley.katherine@gmail.com" class="button reveal">Get in touch</a>
-  </div>
-</section>
-
-<footer>
+<footer id="contact">
   <div class="container">
     <div>
       <div class="name">Katie Scanlon Cooley, PhD</div>
+      <a href="mailto:cooley.katherine@gmail.com" class="footer-cta">Get in touch &rarr;</a>
       <div style="margin-top: 0.5rem;">Spokane, WA &middot; <a href="mailto:cooley.katherine@gmail.com">cooley.katherine@gmail.com</a></div>
     </div>
     <div>
