@@ -213,6 +213,28 @@
     font-weight: 400;
     line-height: 1.55;
   }
+  .about p.about-statement {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    max-width: 34ch;
+    margin-bottom: 2rem;
+  }
+  .about-link {
+    display: inline-block;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: 500;
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+  }
+  .about-link:hover { color: var(--ink); border-bottom-color: var(--ink); }
   .about p a {
     color: var(--ink);
     text-decoration: none;
@@ -488,9 +510,8 @@
       <img class="photo" src="IMG_5264.jpg" alt="Dr. Katie Scanlon Cooley"></div>
       <div>
         <div class="section-label">About</div>
-        <p>I approach the body as a participant in knowing, and the most immediate link to our states of mind we have.</p>
-        <p>As a scholar-practitioner I am drawn toward how the phenomenological, qualitative, and somatic weave together in our embodied self-understanding, habitual patterns, and the relationship between emotional experience and bodily life.</p>
-        <p>I teach graduate students at Saybrook University, mentor doctoral researchers, and develop interdisciplinary curricula at <a href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Joy Yoga Project</a> that bring scholarly inquiry together with embodied practice.</p>
+        <p class="about-statement">Our body is the most immediate link we have to our states of mind. In my teaching and research, I share the tools and practices that have created volume, capacity, and ease in my life, inspired by my teachers, my peers, and the teachings themselves.</p>
+        <a class="about-link" href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Classes with me at Joy Yoga Project &rarr;</a>
       </div>
     </div>
   </div>
