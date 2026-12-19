@@ -230,6 +230,20 @@
   .item-action:hover { color: var(--paper); border-bottom-color: var(--paper); }
   .item-note { font-size: 0.82rem; color: rgba(255,255,255,0.5); }
 
+  /* Photo band */
+  .photo-band { position: relative; margin: 0; background: var(--ink); overflow: hidden; }
+  .photo-band img {
+    width: 100%; height: clamp(320px, 52vw, 680px); object-fit: cover; object-position: 60% 35%;
+    transform: scale(1.06); transition: transform 1.6s cubic-bezier(.2,.7,.2,1);
+  }
+  .photo-band.in img { transform: scale(1); }
+  .photo-band figcaption {
+    position: absolute; left: 2.5rem; bottom: 1.5rem;
+    font-family: var(--head); font-weight: 500; text-transform: uppercase;
+    letter-spacing: 0.16em; font-size: 0.72rem; color: rgba(255,255,255,0.85);
+  }
+  @media (prefers-reduced-motion: reduce) { .photo-band img { transform: none; transition: none; } }
+
   /* CTA */
   .cta { background: var(--teal); color: var(--paper); text-align: center; padding: 8rem 0; }
   .cta .big { margin-left: auto; margin-right: auto; max-width: 16ch; }
@@ -303,8 +317,8 @@
 <header class="hero" id="top">
   <div class="container hero-text">
     <div class="kicker">Embodied &middot; Relational &middot; Katonah Yoga&reg;</div>
-    <h1>Embodiment, psychology, and the <span class="accent">science</span> of the lived body.</h1>
-    <p class="lead">I explore how lived bodily experience shapes psychological life, perception, and the possibilities for being.</p>
+    <h1>Practical ways to <span class="accent">care</span> for the body you live in.</h1>
+    <p class="lead">Since 1998, I've studied yoga, the mystics, and the science of how bodies work and how we live in them. I help people take care of their bodies, and through their bodies, themselves.</p>
   </div>
   <figure class="hero-figure">
     <img src="hero-wide.jpg" width="2400" height="1460" alt="Katie Scanlon Cooley in a supine yoga posture, one knee drawn in, a wooden block beneath her sacrum">
@@ -421,6 +435,7 @@
 <section id="work" class="work">
   <div class="container">
     <div class="kicker reveal">Teaching &amp; research</div>
+    <h2 class="big reveal">Embodiment, psychology, and the <span style="color: var(--teal);">science</span> of the lived body.</h2>
     <div class="areas">
       <div class="area reveal">
         <div class="num">01 &mdash; Teaching</div>
@@ -520,6 +535,11 @@
   </div>
 </section>
 
+<figure class="photo-band">
+  <img src="speaking.jpg" width="1764" height="840" alt="Katie Cooley reading aloud at a microphone, a projected black-and-white image behind her" loading="lazy">
+  <figcaption>Reading at the lululemon Ambassador Summit</figcaption>
+</figure>
+
 <section id="contact" class="cta">
   <div class="container">
     <h2 class="big reveal">Interested in working together?</h2>
@@ -546,7 +566,7 @@
 
 <script>
   (function () {
-    var els = document.querySelectorAll('.reveal');
+    var els = document.querySelectorAll('.reveal, .photo-band');
     if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
