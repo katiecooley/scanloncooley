@@ -153,6 +153,17 @@
     letter-spacing: 0.05em; font-size: 1.15rem; line-height: 1.2; margin-bottom: 1rem;
   }
   .practice-col p { color: var(--ink-soft); font-size: 1.05rem; line-height: 1.65; }
+  .feeling { border-top: 4px solid var(--teal); padding-top: 1.75rem; }
+  .feeling h3 {
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.12em; font-size: 0.85rem; color: var(--teal); margin-bottom: 1.25rem;
+  }
+  .feeling-list { list-style: none; }
+  .feeling-list li {
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(1.3rem, 2.6vw, 2.1rem); line-height: 1.15; letter-spacing: 0.01em;
+    padding: 1.1rem 0; border-bottom: 1px solid var(--line);
+  }
   .practice-close { border-top: 1px solid var(--line); padding-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem 3rem; }
   .practice-close p { font-size: 1.15rem; max-width: 60ch; }
   @media (max-width: 860px) { .practice-grid { grid-template-columns: 1fr; gap: 2.25rem; } }
@@ -387,20 +398,14 @@
     <div class="kicker reveal">Practice</div>
     <h2 class="big reveal">Something you feel in your bones.</h2>
     <p class="practice-quote reveal">&ldquo;I have a complicated relationship with my body.&rdquo;</p>
-    <p class="practice-intro reveal">I hear it all the time, often from people who have done everything they were told: trained, stretched, rested, and tried again. The body becomes one more thing to manage, and the relationship gets harder, not easier.</p>
-    <div class="practice-grid stagger">
-      <div class="practice-col reveal" style="--i:0">
-        <h3>What you might be feeling</h3>
-        <p>A body that&rsquo;s become something to manage. Old injuries that set the terms. A mind that runs ahead while the body trails behind.</p>
-      </div>
-      <div class="practice-col reveal" style="--i:1">
-        <h3>What practice offers</h3>
-        <p>Not a fix, but a relationship: practical ways to care for the body you live in, so it can become a place you return to rather than a problem you work around.</p>
-      </div>
-      <div class="practice-col reveal" style="--i:2">
-        <h3>What we do together</h3>
-        <p>Katonah Yoga&reg;, breath, and simple reflective practices, in small groups at Joy Yoga Project. A steady structure, offered with care.</p>
-      </div>
+    <p class="practice-intro reveal">In thousands of sessions with people of all ages and all abilities, one of the most common experiences people struggle with, deeper than injury, deeper than size and shape, is the complicated relationship we have with our bodies.</p>
+    <div class="feeling reveal">
+      <h3>What you are feeling</h3>
+      <ul class="feeling-list stagger">
+        <li class="reveal" style="--i:0">What used to work isn&rsquo;t working anymore.</li>
+        <li class="reveal" style="--i:1">Limitations from old patterns.</li>
+        <li class="reveal" style="--i:2">Thinking that isn&rsquo;t helping.</li>
+      </ul>
     </div>
   </div>
 </section>
