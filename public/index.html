@@ -242,6 +242,92 @@
   }
   .about p a:hover { color: var(--accent); }
 
+  /* Ways to work with me */
+  .offer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--line);
+    margin-top: 1rem;
+  }
+  .offer {
+    padding: 2.5rem 2rem 2.5rem 0;
+    border-right: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+  }
+  .offer + .offer { padding-left: 2rem; }
+  .offer:last-child { border-right: none; padding-right: 0; }
+  .offer-num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--accent);
+    margin-bottom: 1.25rem;
+  }
+  .offer h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: 1.3rem;
+    line-height: 1.25;
+    margin-bottom: 0.9rem;
+  }
+  .offer p {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+    flex: 1;
+  }
+  .offer a {
+    align-self: flex-start;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-weight: 500;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+  }
+  .offer a:hover { color: var(--accent); }
+
+  /* My path */
+  .path { background: var(--paper-alt); }
+  .path-list { list-style: none; margin-top: 1rem; }
+  .path-list li {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2rem;
+    padding: 1.75rem 0;
+    border-top: 1px solid var(--line);
+    align-items: baseline;
+  }
+  .path-list li:last-child { border-bottom: 1px solid var(--line); }
+  .path-when {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    font-weight: 300;
+  }
+  .path-list p {
+    font-size: 1rem;
+    color: var(--ink-soft);
+    line-height: 1.65;
+    max-width: 60ch;
+  }
+  .path-list a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent); }
+  .path-list a:hover { color: var(--accent); }
+  @media (max-width: 1000px) {
+    .offer-grid { grid-template-columns: repeat(2, 1fr); }
+    .offer { border-bottom: 1px solid var(--line); }
+    .offer:nth-child(2) { border-right: none; padding-right: 0; }
+    .offer:nth-child(3) { padding-left: 0; }
+  }
+  @media (max-width: 640px) {
+    .offer-grid { grid-template-columns: 1fr; }
+    .offer, .offer + .offer { padding: 2rem 0; border-right: none; }
+    .path-list li { grid-template-columns: 1fr; gap: 0.4rem; }
+  }
+
   /* Work areas */
   .work .areas {
     display: grid;
@@ -461,10 +547,10 @@
   <div class="container">
     <div class="logo">Katie Scanlon Cooley<span style="color: var(--ink-soft); font-weight: 400;">, PhD</span></div>
     <ul>
-      <li><a href="#about">About</a></li>
+      <li><a href="#offerings">Work with me</a></li>
+      <li><a href="#path">Path</a></li>
       <li><a href="#book">Book</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#writing">Writing</a></li>
+      <li><a href="#work">Research</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -473,7 +559,7 @@
 <header class="hero">
   <div class="hero-top">
     <div class="hero-text">
-      <div class="eyebrow">Embodiment &middot; Attachment &middot; Katonah Yoga&reg;</div>
+      <div class="eyebrow">Embodied &middot; Relational &middot; Katonah Yoga&reg;</div>
       <h1>Embodiment, psychology, and the <em>science</em> of the lived body.</h1>
       <p class="lead">I explore how lived bodily experience shapes psychological life, perception, and the possibilities for being.</p>
     </div>
@@ -516,6 +602,64 @@
     </div>
   </div>
 </section>
+
+<section id="offerings" class="offerings">
+  <div class="container">
+    <div class="section-label">Ways to work with me</div>
+    <div class="offer-grid">
+      <div class="offer">
+        <div class="offer-num">01</div>
+        <h3>Practice</h3>
+        <p>Classes and small-group practice with Katie Cooley at Joy Yoga Project in Spokane, rooted in Katonah Yoga&reg;.</p>
+        <a href="mailto:cooley.katherine@gmail.com?subject=Practice%20at%20Joy%20Yoga%20Project">By invitation &middot; Inquire &rarr;</a>
+      </div>
+      <div class="offer">
+        <div class="offer-num">02</div>
+        <h3>Teaching &amp; mentorship</h3>
+        <p>Graduate teaching at Saybrook University, doctoral advising and methodology support, and Mind-Body-Spirit Integration small groups.</p>
+        <a href="#work">More on teaching &rarr;</a>
+      </div>
+      <div class="offer">
+        <div class="offer-num">03</div>
+        <h3>Research</h3>
+        <p>First-person and qualitative inquiry into embodiment, habit, and the relational body, including the Self-Emergence Framework.</p>
+        <a href="#writing">Selected work &rarr;</a>
+      </div>
+      <div class="offer">
+        <div class="offer-num">04</div>
+        <h3>Talks &amp; collaboration</h3>
+        <p>Invited lectures, workshops, and research partnerships for programs and practitioners.</p>
+        <a href="#contact">Get in touch &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="path" class="path">
+  <div class="container">
+    <div class="section-label">My path</div>
+    <ol class="path-list">
+      <li>
+        <div class="path-when">Rowing</div>
+        <p>College, then the US national team. My first education in the mind-body dialogue.</p>
+      </li>
+      <li>
+        <div class="path-when">Yoga</div>
+        <p>Years of practice and teaching, including Spokane Yoga Shala, then finding Katonah Yoga&reg; while researching somatic trauma. Certified 2024.</p>
+      </li>
+      <li>
+        <div class="path-when">Scholarship</div>
+        <p>Saybrook University faculty since 2020. PhD in Mind-Body Medicine, 2025.</p>
+      </li>
+      <li>
+        <div class="path-when">Writing</div>
+        <p><a href="#book"><em>The Song in Our Bones</em></a>, 2025.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- IN THEIR WORDS: add 2–3 quotes here when ready -->
 
 <section id="book" class="book">
   <div class="container">
@@ -642,8 +786,8 @@
 
 <section id="contact" class="cta">
   <div class="container">
-    <h2>Interested in collaborating?</h2>
-    <p>I welcome inquiries from faculty, programs, and doctoral researchers whose work touches embodiment, qualitative and first-person methods, or somatic education &mdash; including research collaboration, invited lectures, and teaching.</p>
+    <h2>Interested in working together?</h2>
+    <p>I welcome inquiries from students and practitioners interested in practice, and from faculty, programs, and doctoral researchers whose work touches embodiment, qualitative and first-person methods, or somatic education &mdash; including research collaboration, invited lectures, and teaching.</p>
     <a href="mailto:cooley.katherine@gmail.com" class="button">Get in touch</a>
   </div>
 </section>
