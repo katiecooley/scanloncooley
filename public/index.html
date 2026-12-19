@@ -168,6 +168,26 @@
   .practice-close p { font-size: 1.15rem; max-width: 60ch; }
   @media (max-width: 860px) { .practice-grid { grid-template-columns: 1fr; gap: 2.25rem; } }
 
+  /* Another way */
+  .approach { background: var(--ink); color: var(--paper); }
+  .approach .kicker { color: var(--teal-light); }
+  .approach-lede { font-size: clamp(1.25rem, 2.2vw, 1.8rem); line-height: 1.4; max-width: 44ch; margin-bottom: 3rem; color: rgba(255,255,255,0.88); }
+  .approach .big { max-width: 18ch; }
+  .approach-body { max-width: 62ch; margin-bottom: 4.5rem; }
+  .approach-body p { font-size: 1.15rem; color: rgba(255,255,255,0.8); margin-bottom: 1.25rem; }
+  .themes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .theme { border-top: 4px solid var(--teal-light); padding-top: 1.5rem; }
+  .theme-label {
+    font-family: var(--head); font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.18em; font-size: 0.7rem; color: var(--teal-light); margin-bottom: 0.9rem;
+  }
+  .theme-line {
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(1.25rem, 2vw, 1.65rem); line-height: 1.12;
+  }
+  @media (max-width: 1000px) { .themes { grid-template-columns: repeat(2, 1fr); gap: 2.5rem 2rem; } }
+  @media (max-width: 560px) { .themes { grid-template-columns: 1fr; } }
+
   /* Ways to work with me */
   .offerings { background: var(--teal); color: var(--paper); }
   .offerings .kicker { color: var(--teal-light); }
@@ -192,6 +212,7 @@
   }
 
   /* My path */
+  .path-intro { font-size: clamp(1.25rem, 2.2vw, 1.7rem); line-height: 1.4; max-width: 46ch; margin-bottom: 3rem; }
   .path-list { list-style: none; border-top: 2px solid var(--ink); }
   .path-list li {
     display: grid; grid-template-columns: 280px 1fr; gap: 2.5rem;
@@ -346,8 +367,8 @@
 <header class="hero" id="top">
   <div class="container hero-text">
     <div class="kicker">Classes &middot; Programs &middot; Mentorship</div>
-    <h1>Practical ways to <span class="accent">care</span> for the body you live in.</h1>
-    <p class="lead">Since 1998, I've studied yoga, the mystics, and the science of how bodies work and how we live in them. I help people take care of their bodies, and through their bodies, themselves.</p>
+    <h1>Feeling better is a <span class="accent">practice.</span></h1>
+    <p class="lead">Learn to work with your body in ways that support your mind, your health, and your life.</p>
   </div>
   <figure class="hero-figure">
     <img src="hero-wide.jpg" width="2400" height="1460" alt="Katie Scanlon Cooley in a supine yoga posture, one knee drawn in, a wooden block beneath her sacrum">
@@ -410,6 +431,36 @@
   </div>
 </section>
 
+<section id="approach" class="approach">
+  <div class="container">
+    <div class="kicker reveal">Another way</div>
+    <p class="approach-lede reveal">Across cultures and eras, people have wrestled with the same dilemma: how to have a mind without losing it. How to be in a body and find joy, avoid bitterness, and feel good.</p>
+    <h2 class="big reveal">You cannot take the fortress by charging its front gate.</h2>
+    <div class="approach-body reveal">
+      <p>Many have tried to master the mind with thought alone. But I lean toward another view: the mind resists direct assault, meeting every advance with more thought. We need another way.</p>
+      <p>The goal is not only to experience calm when your system has lost the ability to do so, but also to access the full range of what is available to you.</p>
+    </div>
+    <div class="themes stagger">
+      <div class="theme reveal" style="--i:0">
+        <div class="theme-label">Embodiment</div>
+        <div class="theme-line">Feel at home in yourself.</div>
+      </div>
+      <div class="theme reveal" style="--i:1">
+        <div class="theme-label">Repatterning</div>
+        <div class="theme-line">Discover another way.</div>
+      </div>
+      <div class="theme reveal" style="--i:2">
+        <div class="theme-label">Physiological function</div>
+        <div class="theme-line">Develop a body that supports your life.</div>
+      </div>
+      <div class="theme reveal" style="--i:3">
+        <div class="theme-label">Presence &amp; possibility</div>
+        <div class="theme-line">Feel more alive.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="offerings" class="offerings">
   <div class="container">
     <div class="kicker reveal">Ways to work with me</div>
@@ -446,6 +497,7 @@
 <section id="path" class="path">
   <div class="container">
     <div class="kicker reveal">My path</div>
+    <p class="path-intro reveal">Since 1998, I&rsquo;ve studied yoga, the mystics, and the science of how bodies work and how we live in them. I help people take care of their bodies, and through their bodies, themselves.</p>
     <ol class="path-list">
       <li class="reveal">
         <div class="path-when">Elite athletics</div>
