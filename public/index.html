@@ -188,6 +188,17 @@
   @media (max-width: 1000px) { .themes { grid-template-columns: repeat(2, 1fr); gap: 2.5rem 2rem; } }
   @media (max-width: 560px) { .themes { grid-template-columns: 1fr; } }
 
+  /* About text */
+  .about-title {
+    font-family: var(--head); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(1.9rem, 4vw, 3.3rem); line-height: 1.02; letter-spacing: 0.01em;
+    max-width: 16ch; margin-bottom: 1.75rem;
+  }
+  .about-title::before { content: ''; display: block; width: 64px; height: 4px; background: var(--teal); margin-bottom: 1.75rem; }
+  .about-lede { font-size: clamp(1.3rem, 2.2vw, 1.75rem); line-height: 1.35; color: var(--teal-deep); max-width: 34ch; margin-bottom: 1.5rem; }
+  .about-body { font-size: 1.12rem; color: var(--ink-soft); max-width: 58ch; margin-bottom: 1.15rem; }
+  .about-body:last-of-type { margin-bottom: 2.25rem; }
+
   /* Ways to work with me */
   .offerings { background: var(--teal); color: var(--paper); }
   .offerings .kicker { color: var(--teal-light); }
@@ -409,8 +420,10 @@
     <img class="photo reveal" src="IMG_5264.jpg" alt="Dr. Katie Scanlon Cooley">
     <div class="reveal">
       <div class="kicker">About</div>
-      <blockquote>Our body is the most immediate link we have to our states of mind. In my teaching and research, I share the tools and practices that have created volume, capacity, and ease in my life, inspired by my teachers, my peers, and the teachings themselves.</blockquote>
-      <a class="arrow-link" href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Classes with me at Joy Yoga Project &rarr;</a>
+      <h2 class="about-title">The body is the mother of the self.</h2>
+      <p class="about-lede">Our body is the most immediate link we have to our state of mind.</p>
+      <p class="about-body">What I mean by this is that our inner world is not simply something we carry around in our bodies; it is something our bodies continually bring into being.</p>
+      <p class="about-body">When we learn to work with our body, we open up new possibilities for how we experience ourselves and the world.</p>      <a class="arrow-link" href="https://www.joyyogaproject.com" target="_blank" rel="noopener">Classes with me at Joy Yoga Project &rarr;</a>
     </div>
   </div>
 </section>
@@ -427,11 +440,12 @@
     <p class="practice-quote reveal">&ldquo;I have a complicated relationship with my body.&rdquo;</p>
     <p class="practice-intro reveal">In thousands of sessions with people of all ages and all abilities, one of the most common experiences people struggle with, deeper than injury, deeper than size and shape, is the complicated relationship we have with our bodies.</p>
     <div class="feeling reveal">
-      <h3>What you are feeling</h3>
+      <h3>What brings you here</h3>
       <ul class="feeling-list stagger">
         <li class="reveal" style="--i:0">What used to work isn&rsquo;t working anymore.</li>
-        <li class="reveal" style="--i:1">Limitations from old patterns.</li>
-        <li class="reveal" style="--i:2">Thinking that isn&rsquo;t helping.</li>
+        <li class="reveal" style="--i:1">You keep finding yourself in the same patterns.</li>
+        <li class="reveal" style="--i:2">You can&rsquo;t seem to think your way into feeling better.</li>
+        <li class="reveal" style="--i:3">You want to feel more at ease, more capable, more alive.</li>
       </ul>
     </div>
   </div>
@@ -444,7 +458,7 @@
     <h2 class="big reveal">You cannot take the fortress by charging its front gate.</h2>
     <div class="approach-body reveal">
       <p>Many have tried to master the mind with thought alone. But I lean toward another view: the mind resists direct assault, meeting every advance with more thought. We need another way.</p>
-      <p>The goal is not only to experience calm when your system has lost the ability to do so, but also to access the full range of what is available to you.</p>
+      <p>The purpose of practice is not simply to remedy what is wrong, but to cultivate what is possible. There is so much more available to us when we learn to work with the organizing principles of the body.</p>
     </div>
     <div class="themes stagger">
       <div class="theme reveal" style="--i:0">
@@ -503,7 +517,7 @@
 <section id="path" class="path">
   <div class="container">
     <div class="kicker reveal">My path</div>
-    <p class="path-intro reveal">Since 1998, I&rsquo;ve studied yoga, the mystics, and the science of how bodies work and how we live in them. I help people take care of their bodies, and through their bodies, themselves.</p>
+    <p class="path-intro reveal">Since I started teaching yoga in 1998, I have been helping people explore themselves through their bodies. I&rsquo;ve studied classical yoga, the mystics, and the science of how the body works, and I keep coming back to the body (which includes our mind) as a generative source of collective abundance.</p>
     <ol class="path-list">
       <li class="reveal">
         <div class="path-when">Elite athletics</div>
